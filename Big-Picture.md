@@ -17,7 +17,7 @@ Da Fitness dir besonders hilft, wenn du sie regelmäßig ausführst, belohnen wi
 - Tagespunkte, für jeden aufeinanderfolgenden Tag, an dem du Challenges absolvierst oder Ziele erreichst 
 
 # Wie funktioniert unsere Anwendung
-Die Anwendung ist webbasiert, du musst dich nur anmelden und kannst loslegen. Damit wir Daten zu deinen Schritten erhalten, musst du erstmalig einen Drittanbieter verbinden, z.B. Fitbit. DuoGradus sammelt selbst keine Daten. 
+Die Anwendung ist webbasiert, du musst dich nur anmelden und kannst loslegen. Damit wir Daten zu deinen Schritten erhalten, musst du erstmalig einen Drittanbieter verbinden, z.B. Fitbit. DuoGradus sammelt selbst keine Daten direkt von Wearables. 
 
 Wenn du dich angemeldet hast, findest du auf deiner Startseite Challenges. Diese kannst du absolvieren, wodurch du weitere Challenges freischaltest, manchmal auch Belohnungen. 
 
