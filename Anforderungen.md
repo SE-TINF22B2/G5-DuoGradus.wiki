@@ -1,5 +1,21 @@
-Anforderungen an die Anwendung
+Auf dieser Seite werden die Anforderungen an die Anwendung festgehalten. Diese Liste enthält dabei die Anforderungen **aus Anwendersicht** (in besonderen Fällen, gesondert gekennzeichnet noch eine Technische Notiz, die allerdings kein Teil der Anforderungen ist).
 
+Anforderungen durchlaufen einen Prozess
+
+```mermaid
+
+flowchart TD
+  discussion["`Anforderung als Idee in den [Discussions](https://github.com/SE-TINF22B2/G5-DuoGradus/discussions/new?category=anforderungen) veröffentlichen`"]
+  teamdis["Diskussion im Team über die Anforderung"]
+  add["`Aufnehmen der Anforderung in die [Anforderungsliste](https://github.com/SE-TINF22B2/G5-DuoGradus/wiki/Anforderungen)`"]
+  prio["Priorisierung / Optionale Umsetzung festlegen"]
+  refine["Technische Planung"]
+
+  discussion --> teamdis
+  teamdis --> add
+  add --> prio
+  prio --> refine 
+```
 
 ## Integration mit Drittanbietern zur Datenerhebung [PM-1]
 Das Produkt soll Schritt- und eventuell Aktivitätsdaten von externen Anbietern erfassen. Diese Anforderung ergibt sich aus der Grundfunktionalität der Anwendung, sowie der Anforderung des Auftraggebers.
@@ -46,7 +62,7 @@ Optional: Nachrichten mithilfe generativer AI erstellen.
 Benachrichtiungen z.B. über E-Mail
 
 ## Rangliste [PM-4]
-Die Anwendung bietet Nutzern die Möglichkeit sich in einer Rangliste zu vergleichen. Dabei gibt es eine globale Rangliste und eine private Rangliste, in der sich Nutzer mit Freunden vergleichen können.
+Die Anwendung bietet Nutzern die Möglichkeit sich in einer Rangliste zu vergleichen. Dabei gibt es eine globale Rangliste und eine private Rangliste, in der sich Nutzer mit Freunden vergleichen können. Die Platzierung in der Rangliste wird über die Punkte des Spielers entschieden.
 
 Für die private Rangliste müssen Nutzer Freundschaftsanfragen an Nutzer senden können und ihre Freundesliste verwalten können.
 
@@ -65,5 +81,10 @@ Die Anwendung soll, falls durch die Drittanbieter [PM-1] bereitgestellt, dem Nut
 
 Diese Daten können zudem für Aufgaben oder Erfolge verwendet werden.
 
-## Unterstützung für verschiedene Anmeldeverfahren
+## Unterstützung für verschiedene Anmeldeverfahren [PM-9]
 Das System ermöglicht es dem Nutzer sich über verschiedene Verfahren und Dienstanbieter (z.B. Google, Apple) anzumelden. Für die Integration kann optional ein Drittsystem verantwortlich sein.
+
+## Punkte
+Das System soll dem Spieler für an Abschluss von Aktivitäten / das Erreichen eines Ziels Punkte zuteilen. Die Höhe der Punkte ist abhängig von der Aktivität bzw. dem Ziel und möglicherweise noch von weiteren, dynamischen Parametern (z.B. Bonus-Punkte für das Erreichen von Zielen in einer bestimmten Zeit)
+
+## 
