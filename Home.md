@@ -1,3 +1,7 @@
 ### Willkommen im Wiki des GuoGradus Projektes!
 
-Wir nutzen das Wiki sowohl für interne, als auch (in der Zukunft) für externe Dokumentation.
+🥇 [Big Picture ](https://github.com/SE-TINF22B2/G5-DuoGradus/wiki/Big-Picture)
+
+🥈 [Project Guideline](https://github.com/SE-TINF22B2/G5-DuoGradus/wiki/Project-Guideline)
+
+🥉 [Anforderungen](https://github.com/SE-TINF22B2/G5-DuoGradus/wiki/Anforderungen)
