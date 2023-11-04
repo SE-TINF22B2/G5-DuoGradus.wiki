@@ -1,6 +1,6 @@
 Auf dieser Seite werden die Anforderungen an die Anwendung festgehalten. Diese Liste enthält dabei die Anforderungen **aus Anwendersicht** (in besonderen Fällen, gesondert gekennzeichnet noch eine Technische Notiz, die allerdings kein Teil der Anforderungen ist).
 
-Anforderungen durchlaufen einen Prozess
+Anforderungen durchlaufen einen Prozess:
 
 ```mermaid
 
@@ -16,6 +16,8 @@ flowchart TD
   add --> prio
   prio --> refine 
 ```
+
+Der Aktuelle Status der Anforderungen wird [hier](https://github.com/orgs/SE-TINF22B2/projects/19/views/1) festgehalten.
 
 ## Integration mit Drittanbietern zur Datenerhebung [PM-1]
 Das Produkt soll Schritt- und eventuell Aktivitätsdaten von externen Anbietern erfassen. Diese Anforderung ergibt sich aus der Grundfunktionalität der Anwendung, sowie der Anforderung des Auftraggebers.
