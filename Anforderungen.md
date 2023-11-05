@@ -86,7 +86,7 @@ Diese Daten können zudem für Aufgaben oder Erfolge verwendet werden.
 ## Unterstützung für verschiedene Anmeldeverfahren [PM-9]
 Das System ermöglicht es dem Nutzer sich über verschiedene Verfahren und Dienstanbieter (z.B. Google, Apple) anzumelden. Für die Integration kann optional ein Drittsystem verantwortlich sein.
 
-## Punkte
+## Punkte [PM-10]
 Das System soll dem Spieler für an Abschluss von Aktivitäten / das Erreichen eines Ziels Punkte zuteilen. Die Höhe der Punkte ist abhängig von der Aktivität bzw. dem Ziel und möglicherweise noch von weiteren, dynamischen Parametern (z.B. Bonus-Punkte für das Erreichen von Zielen in einer bestimmten Zeit)
 
 ## 
