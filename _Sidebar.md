@@ -4,7 +4,7 @@
 
 🕒 Projektmangement
   - 📄 [Anforderungen](https://github.com/SE-TINF22B2/G5-DuoGradus/wiki/Anforderungen)
-  - ⚙️ (soon) Technische Planung
+  - ⚙️ [Technische Planung](https://github.com/SE-TINF22B2/G5-DuoGradus/wiki/Technische%20Planung)
 
 🪧 Weiteres
   - 📱 [Mockups](https://github.com/SE-TINF22B2/G5-DuoGradus/wiki/Mockups)
