@@ -8,4 +8,4 @@
     - [API](https://github.com/SE-TINF22B2/G5-DuoGradus/wiki/API)
 
 🪧 Weiteres
-  - 📱 [Mockups](https://github.com/SE-TINF22B2/G5-DuoGradus/wiki/Mockups)
+  - 📱 [Benutzeroberfläche](https://github.com/SE-TINF22B2/G5-DuoGradus/wiki/Mockups)
