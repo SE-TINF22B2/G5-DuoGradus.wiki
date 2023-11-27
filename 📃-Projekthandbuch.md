@@ -2,6 +2,14 @@
 
 Hier beschrieben ist eine Anleitung für alle Projektmitglieder für das beitragen zu diesem Projekt. Es ist sehr Wichtig, dass alle Projektmitglieder das Projektmanagement, sowohl als auch die Struktur dieses Projektes verstehen, damit wir gemeinsam effektiv daran arbeiten können.
 
+## Projektmitglieder
+
+- Frontend - Luis ➡️ [Profil](https://github.com/wwwLuis)
+- Frontend - Justin ➡️ [Profil](https://github.com/Jstn2004)
+- Backend - Ingo ➡️ [Profil](https://github.com/OG-NI)
+- Backend - Henry ➡️ [Profil](https://github.com/henrybrink)
+- Projektmanagement - Benedict ➡️ [Profil](https://github.com/benegamz)
+
 ## Projektmanagement
 
 Das Projektmanagement dieses Projektes gliedert sich in folgende Teile:
@@ -47,4 +55,5 @@ welche jeweils den Backlog verschieden gegliedert darstellen.
 ---
 
 Die Inspiration für eine Project Guideline ist von [Gruppe 4](https://github.com/SE-TINF22B2/G4-Get2Gether/discussions/14)
+
 
