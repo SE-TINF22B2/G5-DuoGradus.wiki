@@ -8,7 +8,7 @@
 ⚙️ **[Technische Planung](https://github.com/SE-TINF22B2/G5-DuoGradus/wiki/Technische%20Planung)**
   - 📎 [API](https://github.com/SE-TINF22B2/G5-DuoGradus/wiki/API)
   - 💻 [Backend - Guidelines & Setup](https://github.com/SE-TINF22B2/G5-DuoGradus/wiki/Backend-%E2%80%90-Projekt-Setup-&-Guidelines)
-  - 💻 [Frontend - Guidelines & Setup](https://github.com/SE-TINF22B2/G5-DuoGradus/wiki/Frontend-%E2%80%90-Projekt-Setup-&-Guidelines)
+  - 🖥️  [Frontend - Guidelines & Setup](https://github.com/SE-TINF22B2/G5-DuoGradus/wiki/Frontend-%E2%80%90-Projekt-Setup-&-Guidelines)
 
 
 🪧 **Weiteres**
