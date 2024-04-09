@@ -1,7 +1,7 @@
 # Architekturübersicht
 ## Backend
 (in Bearbeitung)
-![Architekturentwurf](https://github.com/SE-TINF22B2/G5-DuoGradus/assets/20884220/1480dd08-5759-44c0-bcda-aad220c9c01b)
+![2  Architekturentwurf](https://github.com/SE-TINF22B2/G5-DuoGradus/assets/20884220/38b52078-68f6-4c95-850f-c1e660a66566)
 
 ## Datenmodell
 (in Bearbeitung)
