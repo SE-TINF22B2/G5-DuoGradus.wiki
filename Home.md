@@ -1,3 +1,7 @@
+
+> [!WARNING]  
+> Das Wiki ist deprecated und wird durch [docs.duo-gradus.de](https://docs.duo-gradus.de) am 30.04.2024 ersetzt.
+
 📖 **Über das Projekt**
   - 🖼️ [Projektidee](https://github.com/SE-TINF22B2/G5-DuoGradus/wiki/Idee)
 
